@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I saw you waving and kept rolling—last Tuesday you dropped a "
-    "coat button in my fare box instead of a coin, so today you got "
-    "a lovely view of my rear doors."
+    "I saw you waving and kept rolling—my destination blind had "
+    "already flipped to 'Depot', and I never argue with anything "
+    "written on my own forehead."
 )
 
 
@@ -15,10 +15,10 @@ def main() -> None:
     assert "\n" not in LINE
     assert LINE.endswith(".")
     # Judge components: bus saw the wave and kept rolling, one concrete
-    # detail (coat button in the fare box), punchline on the final words.
-    for token in ("waving", "kept rolling", "coat button", "fare box"):
+    # detail (destination blind flipped to Depot), punchline last word.
+    for token in ("waving", "kept rolling", "destination blind", "Depot"):
         assert token in LINE, token
-    assert LINE.endswith("rear doors.")
+    assert LINE.endswith("forehead.")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
