@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I saw you waving, honest, but my driver's cheese sandwich was "
-    "sliding across the dashboard and braking for you would have "
-    "sent his lunch under the pedals."
+    "I saw you waving and kept rolling—last Tuesday you dropped a "
+    "coat button in my fare box instead of a coin, so today you got "
+    "a lovely view of my rear doors."
 )
 
 
